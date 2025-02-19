@@ -15,7 +15,6 @@ function App() {
   async function loadData(){
     const data1 = await fetch('/data.json');
     const data2 = await data1.json();
-    // console.log(data2);
     setData(data2);
     setLoading(false);
   }
@@ -29,7 +28,10 @@ function App() {
     <>
      {!loading && <Navbar typeOnSearch={setSearchText}/>}
      {!loading && <Categories data={data["houses"]} selectCategory={setCategory} searchedText={searchtext}/>}
+     <div className="flex justify-center">
      {!loading && <List data={data["houses"]} selectedCategory={category} searchedText={searchtext}/>}
+     </div>
+     
     </>
   )
 }

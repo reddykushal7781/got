@@ -22,6 +22,8 @@ const Categories = ({data, selectCategory, searchedText}) => {
                 <button onClick={handleClick} className={`h-[30px]
                 ${selectedBtn === index ? 'bg-white text-black' : 'bg-black text-white'}
                 px-[10px] 
+                hover:bg-white hover:text-black cursor-pointer
+                border-[1px] border-solid border-black
                 rounded-md border-1px border-solid border-black`} key={index} id={index}>{element["name"]}</button>
             ))}
         </div>

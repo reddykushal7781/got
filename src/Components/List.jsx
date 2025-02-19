@@ -11,7 +11,7 @@ const List = ({data, selectedCategory, searchedText}) => {
 
   return (
     <>
-      <div className="cont flex flex-wrap gap-[20px] justify-center">
+      <div className="cont flex flex-wrap gap-[20px] justify-center max-w-[1300px]">
           {searchedText === '' ? 
                               data[selectedCategory]['people'].map((item, index2) => (
                                   <SingleItem item={item} key={index2}/>
